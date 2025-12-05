@@ -1,64 +1,358 @@
 {
-  "name": "Tsarukyan vs Hooker",
-  "date": "November 22, 2025",
-  "location": "ABHA Arena   Doha Qatar",
-  "url": "https://www.ufc.com/event/ufc-fight-night-november-22-2025",
+  "name": "Dvalishvili vs Yan 2",
+  "date": "December 07, 2025",
+  "location": "T-Mobile Arena   Las Vegas, NV United States",
+  "url": "https://www.ufc.com/event/ufc-323",
   "fights": [
     {
-      "fighter1": "Arman Tsarukyan",
-      "fighter2": "Dan Hooker"
+      "fighter1": {
+        "name": "Merab\nDvalishvili",
+        "image": "https://ufc.com/images/styles/athlete_bio_full_body/s3/2025-10/DVALISHVILI_MERAB_L_BELT_10-04.png?itok=28czGqaG",
+        "stats": {
+          "win_streak": "0",
+          "age": "34",
+          "height": "66.00",
+          "weight": "135.00",
+          "reach": "38.00"
+        }
+      },
+      "fighter2": {
+        "name": "Petr\nYan",
+        "image": "https://ufc.com/images/styles/athlete_bio_full_body/s3/2025-07/YAN_PETR_L_07-26.png?itok=B6thBTVc",
+        "stats": {
+          "win_streak": "0",
+          "age": "32",
+          "height": "67.50",
+          "weight": "136.00",
+          "reach": "38.00"
+        }
+      },
+      "weight_class": "Bantamweight Title Bout"
     },
     {
-      "fighter1": "Belal Muhammad",
-      "fighter2": "Ian Machado Garry"
+      "fighter1": {
+        "name": "Alexandre\nPantoja",
+        "image": "https://ufc.com/images/styles/athlete_bio_full_body/s3/2025-06/PANTOJA_ALEXANDRE_L_BELT_06-28.png?itok=aoGh31X9",
+        "stats": {
+          "win_streak": "0",
+          "age": "35",
+          "height": "65.00",
+          "weight": "125.00",
+          "reach": "36.50"
+        }
+      },
+      "fighter2": {
+        "name": "Joshua\nVan",
+        "image": "https://ufc.com/images/styles/athlete_bio_full_body/s3/2025-03/VAN_JOSHUA_L_03-08.png?itok=Y_D7lKGu",
+        "stats": {
+          "win_streak": "0",
+          "age": "24",
+          "height": "65.00",
+          "weight": "125.50",
+          "reach": "35.00"
+        }
+      },
+      "weight_class": "Flyweight Title Bout"
     },
     {
-      "fighter1": "Volkan Oezdemir",
-      "fighter2": "Alonzo Menifield"
+      "fighter1": {
+        "name": "Brandon\nMoreno",
+        "image": "https://ufc.com/images/styles/athlete_bio_full_body/s3/2025-03/MORENO_BRANDON_L_03-29.png?itok=_2Mup1lT",
+        "stats": {
+          "win_streak": "0",
+          "age": "31",
+          "height": "67.00",
+          "weight": "135.00",
+          "reach": "38.00"
+        }
+      },
+      "fighter2": {
+        "name": "Tatsuro\nTaira",
+        "image": "https://ufc.com/images/styles/athlete_bio_full_body/s3/2025-07/TAIRA_TATSURO_L_08-02.png?itok=KjYbMpTq",
+        "stats": {
+          "win_streak": "0",
+          "age": "25",
+          "height": "67.00",
+          "weight": "126.00",
+          "reach": "38.00"
+        }
+      },
+      "weight_class": "Flyweight Bout"
     },
     {
-      "fighter1": "Jack Hermansson",
-      "fighter2": "Myktybek Orolbai"
+      "fighter1": {
+        "name": "Henry\nCejudo",
+        "image": "https://ufc.com/images/styles/athlete_bio_full_body/s3/2025-02/CEJUDO_HENRY_L_02-22.png?itok=HS0aGK9O",
+        "stats": {
+          "win_streak": "0",
+          "age": "38",
+          "height": "64.00",
+          "weight": "135.00",
+          "reach": "37.00"
+        }
+      },
+      "fighter2": {
+        "name": "Payton\nTalbott",
+        "image": "https://ufc.com/images/styles/athlete_bio_full_body/s3/2025-06/TALBOTT_PAYTON_L_06-28.png?itok=bhuohis6",
+        "stats": {
+          "win_streak": "0",
+          "age": "27",
+          "height": "70.00",
+          "weight": "136.00",
+          "reach": "40.00"
+        }
+      },
+      "weight_class": "Bantamweight Bout"
     },
     {
-      "fighter1": "Serghei Spivac",
-      "fighter2": "Shamil Gaziev"
+      "fighter1": {
+        "name": "Jan B\u0142achowicz",
+        "image": "https://ufc.com/images/styles/athlete_bio_full_body/s3/2025-03/BLACHOWICZ_JAN_L_03-22.png?itok=fvewegCl",
+        "stats": {
+          "win_streak": "0",
+          "age": "42",
+          "height": "74.00",
+          "weight": "205.00",
+          "reach": "44.00"
+        }
+      },
+      "fighter2": {
+        "name": "Bogdan\nGuskov",
+        "image": "https://ufc.com/images/styles/athlete_bio_full_body/s3/2025-01/7/GUSKOV_BOGDAN_L_01-18.png?itok=j7pP7AvF",
+        "stats": {
+          "win_streak": "0",
+          "age": "33",
+          "height": "75.00",
+          "weight": "205.00",
+          "reach": "41.00"
+        }
+      },
+      "weight_class": "Light Heavyweight Bout"
     },
     {
-      "fighter1": "Alex Perez",
-      "fighter2": "Asu Almabayev"
+      "fighter1": {
+        "name": "Grant\nDawson",
+        "image": "https://ufc.com/images/styles/athlete_bio_full_body/s3/2025-01/7/DAWSON_GRANT_L_01-18.png?itok=FiYCD9dO",
+        "stats": {
+          "win_streak": "0",
+          "age": "31",
+          "height": "70.00",
+          "weight": "156.00",
+          "reach": "40.00"
+        }
+      },
+      "fighter2": {
+        "name": "Manuel\nTorres",
+        "image": "https://ufc.com/images/styles/athlete_bio_full_body/s3/2025-03/TORRES_MANUEL_L_03-29.png?itok=2vwRRYyU",
+        "stats": {
+          "win_streak": "0",
+          "age": "30",
+          "height": "70.00",
+          "weight": "156.00",
+          "reach": "41.00"
+        }
+      },
+      "weight_class": "Lightweight Bout"
     },
     {
-      "fighter1": "Bogdan Grad",
-      "fighter2": "Luke Riley"
+      "fighter1": {
+        "name": "Terrance\nMcKinney",
+        "image": "https://ufc.com/images/styles/athlete_bio_full_body/s3/2025-06/MCKINNEY_TERRANCE_L_06-28.png?itok=vvaaR1Og",
+        "stats": {
+          "win_streak": "0",
+          "age": "30",
+          "height": "70.00",
+          "weight": "156.00",
+          "reach": "40.00"
+        }
+      },
+      "fighter2": {
+        "name": "Chris\nDuncan",
+        "image": "https://ufc.com/images/styles/athlete_bio_full_body/s3/2023-07/DUNCAN_CHRIS_L_07-22.png?itok=8pB-jTKw",
+        "stats": {
+          "win_streak": "0",
+          "age": "32",
+          "height": "70.00",
+          "weight": "156.00",
+          "reach": "41.00"
+        }
+      },
+      "weight_class": "Lightweight Bout"
     },
     {
-      "fighter1": "Abdulrakhman Yakhyaev",
-      "fighter2": "Rafael Cerqueira"
+      "fighter1": {
+        "name": "Maycee\nBarber",
+        "image": "https://ufc.com/images/styles/athlete_bio_full_body/s3/2025-01/5/BARBER_MAYCEE_L_03-09.png?itok=iVu27QCl",
+        "stats": {
+          "win_streak": "0",
+          "age": "27",
+          "height": "65.00",
+          "weight": "126.50",
+          "reach": "38.00"
+        }
+      },
+      "fighter2": {
+        "name": "Karine\nSilva",
+        "image": "https://ufc.com/images/styles/athlete_bio_full_body/s3/2025-08/SILVA_KARINE_L_08-16.png?itok=2ReHymRu",
+        "stats": {
+          "win_streak": "0",
+          "age": "31",
+          "height": "65.00",
+          "weight": "125.00",
+          "reach": "37.00"
+        }
+      },
+      "weight_class": "Women's Flyweight Bout"
     },
     {
-      "fighter1": "Tagir Ulanbekov",
-      "fighter2": "Kyoji Horiguchi"
+      "fighter1": {
+        "name": "Nazim\nSadykhov",
+        "image": "https://ufc.com/images/styles/athlete_bio_full_body/s3/2025-06/SADYKHOV_NAZIM_L_06-21.png?itok=Abhjl6pC",
+        "stats": {
+          "win_streak": "0",
+          "age": "31",
+          "height": "70.00",
+          "weight": "155.00",
+          "reach": "41.00"
+        }
+      },
+      "fighter2": {
+        "name": "Far\u00e8s Ziam",
+        "image": "https://ufc.com/images/styles/athlete_bio_full_body/s3/2025-01/ZIAM_FARES_L_02-01.png?itok=Ev8QeGF7",
+        "stats": {
+          "win_streak": "0",
+          "age": "27",
+          "height": "73.00",
+          "weight": "156.00",
+          "reach": "42.00"
+        }
+      },
+      "weight_class": "Lightweight Bout"
     },
     {
-      "fighter1": "Bekzat Almakhan",
-      "fighter2": "Aleksandre Topuria"
+      "fighter1": {
+        "name": "Marvin\nVettori",
+        "image": "https://ufc.com/images/styles/athlete_bio_full_body/s3/2025-07/VETTORI_MARVIN_L_07-19.png?itok=hPNL-cpA",
+        "stats": {
+          "win_streak": "0",
+          "age": "32",
+          "height": "72.00",
+          "weight": "186.00",
+          "reach": "41.00"
+        }
+      },
+      "fighter2": {
+        "name": "Brunno Ferreira",
+        "image": "https://ufc.com/images/styles/athlete_bio_full_body/s3/2025-07/FERREIRA_BRUNNO_L_07-19.png?itok=F1WoZzAO",
+        "stats": {
+          "win_streak": "0",
+          "age": "32",
+          "height": "70.00",
+          "weight": "186.00",
+          "reach": "39.00"
+        }
+      },
+      "weight_class": "Middleweight Bout"
     },
     {
-      "fighter1": "Ismail Naurdiev",
-      "fighter2": "Ryan Loder"
+      "fighter1": {
+        "name": "Edson\nBarboza",
+        "image": "https://ufc.com/images/styles/athlete_bio_full_body/s3/2025-08/BARBOZA_EDSON_L_08-16.png?itok=XxVSlLTP",
+        "stats": {
+          "win_streak": "0",
+          "age": "39",
+          "height": "71.00",
+          "weight": "155.50",
+          "reach": "41.00"
+        }
+      },
+      "fighter2": {
+        "name": "Jalin\nTurner",
+        "image": "https://ufc.com/images/styles/athlete_bio_full_body/s3/2025-03/TURNER_JALIN_L_03-08.png?itok=klnZJSVG",
+        "stats": {
+          "win_streak": "0",
+          "age": "30",
+          "height": "75.00",
+          "weight": "154.50",
+          "reach": "46.00"
+        }
+      },
+      "weight_class": "Lightweight Bout"
     },
     {
-      "fighter1": "Nurullo Aliev",
-      "fighter2": "Shem Rock"
+      "fighter1": {
+        "name": "Iwo\nBaraniewski",
+        "image": "https://ufc.com/images/styles/athlete_bio_full_body/s3/2025-09/BARANIEWSKI_IWO_R_09-16.png?itok=DJbttCni",
+        "stats": {
+          "win_streak": "0",
+          "age": "27",
+          "height": "72.50",
+          "weight": "205.00",
+          "reach": "44.50"
+        }
+      },
+      "fighter2": {
+        "name": "Ibo\nAslan",
+        "image": "https://ufc.com/images/styles/athlete_bio_full_body/s3/2025-07/ASLAN_IBO_L_07-26.png?itok=tsw7zxjJ",
+        "stats": {
+          "win_streak": "0",
+          "age": "29",
+          "height": "75.00",
+          "weight": "204.00",
+          "reach": "43.50"
+        }
+      },
+      "weight_class": "Light Heavyweight Bout"
     },
     {
-      "fighter1": "Nicolas Dalby",
-      "fighter2": "Saygid Izagakhmaev"
+      "fighter1": {
+        "name": "Mansur\nAbdul-Malik",
+        "image": "https://ufc.com/images/styles/athlete_bio_full_body/s3/2025-06/ABDUL-MALIK_MANSUR_L_06-14.png?itok=qwFKoGL9",
+        "stats": {
+          "win_streak": "0",
+          "age": "28",
+          "height": "74.00",
+          "weight": "186.00",
+          "reach": "43.00"
+        }
+      },
+      "fighter2": {
+        "name": "Antonio\nTrocoli",
+        "image": "https://ufc.com/images/styles/athlete_bio_full_body/s3/2024-11/TROCOLI_ANTONIO_R_11-09.png?itok=j3yivjVi",
+        "stats": {
+          "win_streak": "0",
+          "age": "34",
+          "height": "77.00",
+          "weight": "186.00",
+          "reach": "44.00"
+        }
+      },
+      "weight_class": "Middleweight Bout"
     },
     {
-      "fighter1": "Marek Bujlo",
-      "fighter2": "Denzel Freeman"
+      "fighter1": {
+        "name": "Muhammad Naimov",
+        "image": "https://ufc.com/images/styles/athlete_bio_full_body/s3/2025-06/NAIMOV_MUHAMMAD_L_06-21.png?itok=lZ7oLvUF",
+        "stats": {
+          "win_streak": "0",
+          "age": "30",
+          "height": "69.00",
+          "weight": "146.00",
+          "reach": "39.50"
+        }
+      },
+      "fighter2": {
+        "name": "Mairon Santos",
+        "image": "https://ufc.com/images/styles/athlete_bio_full_body/s3/2025-03/SANTOS_MAIRON_L_03-08.png?itok=rBecF6MB",
+        "stats": {
+          "win_streak": "0",
+          "age": "25",
+          "height": "67.00",
+          "weight": "155.50",
+          "reach": "40.00"
+        }
+      },
+      "weight_class": "Featherweight Bout"
     }
   ]
 }

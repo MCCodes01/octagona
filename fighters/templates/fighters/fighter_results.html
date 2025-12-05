@@ -1,55 +1,39 @@
-<!DOCTYPE html>
-<html>
-<head>
-    <title>Fighter Results</title>
-    {% load static %}
-    <link rel="stylesheet" href="{% static 'fighters/style.css' %}">
-</head>
-<body style="background-color: #614d4d;">
-    <div class="events-wrapper" style="align-items: flex-start;">
-        <h1 style="font-size: 24px;">Search Results for "{{ query }}"</h1>
+{% extends 'base.html' %}
 
-        {% if fighters %}
-            <div class="events-container">
-                {% for fighter in fighters %}
-                    <div class="event">
+{% block content %}
 
-                        <h2>{{ fighter.first_name }} {{ fighter.last_name }}</h2>
+<div class="text-center mb-4">
+    <h1>Search Results for "{{ query }}"</h1>
+    <a href="/fighters/" class="btn btn-outline mt-2">New Search</a>
+</div>
 
-                        {% if fighter.nickname %}
-                            <p><strong>Nickname:</strong> "{{ fighter.nickname }}"</p>
-                        {% endif %}
+{% if fighters %}
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3">
+    {% for fighter in fighters %}
+    <div class="card">
+        <h2 style="color: var(--primary-red);">{{ fighter.first_name }} {{ fighter.last_name }}</h2>
 
-                        {% if fighter.height %}
-                            <p><strong>Height:</strong> {{ fighter.height }}</p>
-                        {% endif %}
+        {% if fighter.nickname %}
+        <p class="text-muted mb-2">"{{ fighter.nickname }}"</p>
+        {% endif %}
 
-                        {% if fighter.weight %}
-                            <p><strong>Weight:</strong> {{ fighter.weight }}</p>
-                        {% endif %}
+        <div class="mt-2" style="font-size: 0.9rem;">
+            {% if fighter.height %}<p><strong>Height:</strong> {{ fighter.height }}</p>{% endif %}
+            {% if fighter.weight %}<p><strong>Weight:</strong> {{ fighter.weight }}</p>{% endif %}
+            {% if fighter.reach %}<p><strong>Reach:</strong> {{ fighter.reach }}</p>{% endif %}
+            {% if fighter.stance %}<p><strong>Stance:</strong> {{ fighter.stance }}</p>{% endif %}
+        </div>
 
-                        {% if fighter.reach %}
-                            <p><strong>Reach:</strong> {{ fighter.reach }}</p>
-                        {% endif %}
-
-                        {% if fighter.stance %}
-                            <p><strong>Stance:</strong> {{ fighter.stance }}</p>
-                        {% endif %}
-
-                        {% if fighter.dob %}
-                            <p><strong>Date of Birth:</strong> {{ fighter.dob }}</p>
-                        {% endif %}
-
-                        <p><a href="{{ fighter.url }}" target="_blank">UFC Profile</a></p>
-
-                    </div>
-                {% endfor %}
-            </div>
-        {% else %}
-            <p>No fighters found.</p>
-            {% endif %}
-
+        <div class="mt-3">
+            <a href="{{ fighter.url }}" target="_blank" class="btn btn-outline" style="width: 100%;">View Profile</a>
+        </div>
     </div>
-</body>
-</html>
+    {% endfor %}
+</div>
+{% else %}
+<div class="text-center">
+    <p>No fighters found.</p>
+</div>
+{% endif %}
 
+{% endblock %}

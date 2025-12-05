@@ -16,32 +16,36 @@ def search_fighter(request):
             fighters = Fighter.objects.filter(first_name__icontains=parts[0], last_name__icontains=parts[1])
 
     # Attach stats to each fighter
+    # Attach stats to each fighter
     for fighter in fighters:
-        stats_qs = FightStat.objects.filter(fighter=fighter)
-        if stats_qs.exists():
-            fighter.fight_stats = {
-            "total_kd": sum(s.knockdowns for s in stats_qs),
-            "total_sig": sum(s.sig_strikes for s in stats_qs),
-            "total_sig_att": sum(s.sig_strikes_attempted for s in stats_qs),
-            "total_td": sum(s.takedowns for s in stats_qs),
-            "total_td_att": sum(s.takedowns_attempted for s in stats_qs),
-            "total_ctrl": sum(s.control_time for s in stats_qs),
-            "submission_attempts": sum(s.submission_attempts for s in stats_qs),
-            "reversals": sum(s.reversals for s in stats_qs),
-            "head_strikes": sum(s.head_strikes for s in stats_qs),
-            "head_strikes_attempted": sum(s.head_strikes_attempted for s in stats_qs),
-            "body_strikes": sum(s.body_strikes for s in stats_qs),
-            "body_strikes_attempted": sum(s.body_strikes_attempted for s in stats_qs),
-            "leg_strikes": sum(s.leg_strikes for s in stats_qs),
-            "leg_strikes_attempted": sum(s.leg_strikes_attemped for s in stats_qs),
-            "distance_strikes": sum(s.distance_strikes for s in stats_qs),
-            "distance_strikes_attempted": sum(s.distance_strikes_attempted for s in stats_qs),
-            "clinch_strikes": sum(s.clinch_strikes for s in stats_qs),
-            "clinch_strikes_attempted": sum(s.clinch_strikes_attempted for s in stats_qs),
-            "ground_strikes": sum(s.ground_strikes for s in stats_qs),
-            "ground_strikes_attempted": sum(s.ground_strikes_attemped for s in stats_qs),
-        }
-        else:
+        try:
+            stats_qs = FightStat.objects.filter(fighter=fighter)
+            if stats_qs.exists():
+                fighter.fight_stats = {
+                    "total_kd": sum(s.knockdowns for s in stats_qs),
+                    "total_sig": sum(s.sig_strikes for s in stats_qs),
+                    "total_sig_att": sum(s.sig_strikes_attempted for s in stats_qs),
+                    "total_td": sum(s.takedowns for s in stats_qs),
+                    "total_td_att": sum(s.takedowns_attempted for s in stats_qs),
+                    "total_ctrl": sum(s.control_time for s in stats_qs),
+                    "submission_attempts": sum(s.submission_attempts for s in stats_qs),
+                    "reversals": sum(s.reversals for s in stats_qs),
+                    "head_strikes": sum(s.head_strikes for s in stats_qs),
+                    "head_strikes_attempted": sum(s.head_strikes_attempted for s in stats_qs),
+                    "body_strikes": sum(s.body_strikes for s in stats_qs),
+                    "body_strikes_attempted": sum(s.body_strikes_attempted for s in stats_qs),
+                    "leg_strikes": sum(s.leg_strikes for s in stats_qs),
+                    "leg_strikes_attempted": sum(s.leg_strikes_attemped for s in stats_qs),
+                    "distance_strikes": sum(s.distance_strikes for s in stats_qs),
+                    "distance_strikes_attempted": sum(s.distance_strikes_attempted for s in stats_qs),
+                    "clinch_strikes": sum(s.clinch_strikes for s in stats_qs),
+                    "clinch_strikes_attempted": sum(s.clinch_strikes_attempted for s in stats_qs),
+                    "ground_strikes": sum(s.ground_strikes for s in stats_qs),
+                    "ground_strikes_attempted": sum(s.ground_strikes_attemped for s in stats_qs),
+                }
+            else:
+                fighter.fight_stats = None
+        except Exception:
             fighter.fight_stats = None
 
 

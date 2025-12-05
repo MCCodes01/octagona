@@ -1,11 +1,55 @@
+# Virtual Environment
 venv/
+env/
+ENV/
+
+# Python
 __pycache__/
-*.csv
-.DS_STORE
-.env
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Django
 *.log
+*.pot
+*.pyc
+db.sqlite3
+db.sqlite3-journal
+/staticfiles/
+/media/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IDE
 .vscode/
 .idea/
-*.sqlite3
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Kubernetes & Docker
+*.yaml
+*.yml
+!.github/**/*.yaml
+!.github/**/*.yml
+Dockerfile
+docker-compose*.yml
+docker-compose*.yaml
+
+# Data files
+*.csv
+*.json
 load_database/
+
+# Logs
 logs/
+*.log
+
+# OS
+.DS_STORE
+Thumbs.db

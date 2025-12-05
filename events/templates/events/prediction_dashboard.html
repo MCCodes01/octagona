@@ -1,0 +1,179 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+<div class="container mt-4">
+    <h1 class="text-center mb-4" style="color: var(--primary-red);">Prediction Accuracy Dashboard</h1>
+
+    <!-- Stats Cards -->
+    <div class="row mb-5">
+        <div class="col-md-4">
+            <div class="card text-center p-4">
+                <h3>Total Predictions</h3>
+                <div class="display-4">{{ total_predictions }}</div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card text-center p-4">
+                <h3>Correct Predictions</h3>
+                <div class="display-4" style="color: green;">{{ correct_predictions }}</div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card text-center p-4">
+                <h3>Accuracy</h3>
+                <div class="display-4" style="color: {% if accuracy >= 50 %}green{% else %}red{% endif %};">
+                    {{ accuracy|floatformat:1 }}%
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Search -->
+    <div class="mb-4">
+        <form method="get" action="{% url 'prediction_dashboard' %}">
+            <div class="input-group">
+                <input type="text" name="q" class="form-control" placeholder="Search fighter..." value="{{ query }}">
+                <button class="btn btn-primary" type="submit">Search</button>
+            </div>
+        </form>
+    </div>
+
+    <!-- Predictions Table -->
+    <div class="card">
+        <div class="card-header">
+            <h4>Prediction History</h4>
+        </div>
+        <div class="card-body">
+            {% if predictions %}
+            <div class="table-responsive d-none d-md-block">
+                <table class="table table-hover">
+                    <thead>
+                        <tr>
+                            <th>Date</th>
+                            <th>Fight</th>
+                            <th>Prediction</th>
+                            <th>Confidence</th>
+                            <th>Reasoning</th>
+                            <th>Actual Winner</th>
+                            <th>Result</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {% for pred in predictions %}
+                        <tr>
+                            <td>{{ pred.event_date|default:"-" }}</td>
+                            <td>
+                                {{ pred.fighter1.full_name }} vs {{ pred.fighter2.full_name }}
+                            </td>
+                            <td>
+                                {% if pred.fighter1_win_probability > 50 %}
+                                {{ pred.fighter1.full_name }}
+                                {% else %}
+                                {{ pred.fighter2.full_name }}
+                                {% endif %}
+                            </td>
+                            <td>
+                                {% if pred.fighter1_win_probability > 50 %}
+                                {{ pred.fighter1_win_probability }}%
+                                {% else %}
+                                {{ pred.fighter2_win_probability }}%
+                                {% endif %}
+                            </td>
+                            <td>
+                                <small>{{ pred.prediction_summary|default:"-" }}</small>
+                            </td>
+                            <td>
+                                {% if pred.actual_winner %}
+                                {{ pred.actual_winner.full_name }}
+                                {% else %}
+                                <span class="text-muted">Pending</span>
+                                {% endif %}
+                            </td>
+                            <td>
+                                {% if pred.is_completed %}
+                                {% if pred.is_correct %}
+                                <span class="badge bg-success">Correct</span>
+                                {% else %}
+                                <span class="badge bg-danger">Incorrect</span>
+                                {% endif %}
+                                {% else %}
+                                <span class="badge bg-secondary">Pending</span>
+                                {% endif %}
+                            </td>
+                        </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Mobile View (Cards) -->
+            <div class="d-md-none">
+                {% for pred in predictions %}
+                <div class="card mb-3" style="border: 1px solid var(--border-color); background: #252525;">
+                    <div class="card-body">
+                        <div class="d-flex justify-content-between align-items-center mb-2">
+                            <small class="text-muted">{{ pred.event_date|default:"-" }}</small>
+                            {% if pred.is_completed %}
+                            {% if pred.is_correct %}
+                            <span class="badge bg-success">Correct</span>
+                            {% else %}
+                            <span class="badge bg-danger">Incorrect</span>
+                            {% endif %}
+                            {% else %}
+                            <span class="badge bg-secondary">Pending</span>
+                            {% endif %}
+                        </div>
+
+                        <h5 class="text-center mb-3" style="color: white;">
+                            {{ pred.fighter1.full_name }} <span style="color: var(--primary-red);">vs</span> {{ pred.fighter2.full_name }}
+                        </h5>
+
+                        <div class="row mb-2">
+                            <div class="col-6">
+                                <small class="text-muted">Prediction:</small>
+                                <div style="font-weight: bold;">
+                                    {% if pred.fighter1_win_probability > 50 %}
+                                    {{ pred.fighter1.full_name }}
+                                    {% else %}
+                                    {{ pred.fighter2.full_name }}
+                                    {% endif %}
+                                </div>
+                            </div>
+                            <div class="col-6 text-end">
+                                <small class="text-muted">Confidence:</small>
+                                <div style="font-weight: bold;">
+                                    {% if pred.fighter1_win_probability > 50 %}
+                                    {{ pred.fighter1_win_probability }}%
+                                    {% else %}
+                                    {{ pred.fighter2_win_probability }}%
+                                    {% endif %}
+                                </div>
+                            </div>
+                        </div>
+
+                        {% if pred.actual_winner %}
+                        <div class="mb-2">
+                            <small class="text-muted">Actual Winner:</small>
+                            <div
+                                style="color: {% if pred.is_correct %}#4caf50{% else %}#f44336{% endif %}; font-weight: bold;">
+                                {{ pred.actual_winner.full_name }}
+                            </div>
+                        </div>
+                        {% endif %}
+
+                        <div class="mt-3 p-2" style="background: rgba(0,0,0,0.2); border-radius: 4px;">
+                            <small class="text-muted d-block mb-1">Reasoning:</small>
+                            <small style="color: #ccc;">{{ pred.prediction_summary|default:"-" }}</small>
+                        </div>
+                    </div>
+                </div>
+                {% endfor %}
+            </div>
+            {% else %}
+            <p class="text-center text-muted">No completed predictions found.</p>
+            {% endif %}
+        </div>
+    </div>
+</div>
+{% endblock %}

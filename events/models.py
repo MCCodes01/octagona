@@ -22,3 +22,18 @@ class Event(models.Model):
 
     def __str__(self):
         return self.name
+
+
+class UpcomingFightCard(models.Model):
+    card_id = models.AutoField(primary_key=True)
+    event_name = models.CharField(max_length=255)
+    event_date = models.DateField()
+    location = models.CharField(max_length=255, null=True)
+    is_processed = models.BooleanField(default=False)
+    last_updated = models.DateTimeField(auto_now_add=True)
+
+    class Meta:
+        db_table = 'upcoming_fight_cards'
+
+    def __str__(self):
+        return f"{self.event_name} ({self.event_date})"

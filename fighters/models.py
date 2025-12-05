@@ -15,6 +15,7 @@ class Fighter(models.Model):
     if TYPE_CHECKING:
         stats: models.Manager["FightStat"]
 
+    fighter_id = models.AutoField(primary_key=True)
     first_name = models.CharField(max_length=32)
     last_name = models.CharField(max_length=32)
     nickname = models.CharField(max_length=32, null=True)
@@ -23,7 +24,14 @@ class Fighter(models.Model):
     reach = models.CharField(max_length=16, null=True)
     stance = models.CharField(max_length=16, null=True)
     dob = models.DateField(null=True)
+    age = models.CharField(max_length=16, null=True)
     url = models.CharField(max_length=128)
+    image_url = models.URLField(max_length=512, null=True, blank=True)
+    win_streak = models.IntegerField(default=0)
+    fight_class = models.CharField(max_length=64, null=True, blank=True)
+
+    class Meta:
+        db_table = 'fighters'
 
     @property
     def full_name(self):

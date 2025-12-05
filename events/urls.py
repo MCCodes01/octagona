@@ -19,5 +19,6 @@ from django.urls import path
 from . import views
 
 urlpatterns = [
-    path('', views.home_events, name='home_events')
+    path('', views.home_events, name='home_events'),
+    path('dashboard/', views.prediction_dashboard, name='prediction_dashboard'),
 ]
